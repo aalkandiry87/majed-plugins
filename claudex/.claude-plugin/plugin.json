@@ -1,0 +1,14 @@
+{
+  "name": "claudex",
+  "version": "1.0.0",
+  "description": "Claude + Codex working as a pair: one plans or builds, the other reviews, in bounded rounds until the work is approved. Includes claudex-route, which recommends when a second opinion is worth running.",
+  "author": {
+    "name": "Majed Alzaabi",
+    "url": "https://github.com/majedphotos"
+  },
+  "homepage": "https://github.com/majedphotos/majed-plugins/tree/main/claudex",
+  "repository": "https://github.com/majedphotos/majed-plugins/tree/main/claudex",
+  "license": "MIT",
+  "keywords": ["codex", "code-review", "plan-review", "second-opinion", "pair-programming"],
+  "skills": ["./skills/"]
+}
