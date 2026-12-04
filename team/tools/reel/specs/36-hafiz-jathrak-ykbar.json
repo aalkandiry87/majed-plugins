@@ -1,0 +1,126 @@
+{
+ "mood": "night",
+ "fx": "stars",
+ "seed": 336,
+ "tag": "حافز · 32",
+ "palette": {
+  "bg": [
+   "#2a1a24",
+   "#4a2a2e",
+   "#8a4a36"
+  ],
+  "glow": "rgba(227,98,45,0.30)",
+  "ink": "#F4EBDD",
+  "muted": "#e6c9a8",
+  "accent": "#ffb36b",
+  "onAccent": "#2a1a24",
+  "fxColor": "#f4dcc0"
+ },
+ "scenes": [
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "اليوم يوم",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "التربة العالمي",
+     "size": 110,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "الشجرة قبل لا تطلع",
+     "size": 76,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "تبني جذورها",
+     "size": 115,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "تحت الأرض",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "ومحد يشوفها",
+     "size": 115,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "lines": [
+    {
+     "text": "وتعبك اللي محد يشوفه",
+     "size": 72,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "هو جذرك",
+     "size": 130,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "lines": [
+    {
+     "text": "كمّل",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "وبتطلع",
+     "size": 130,
+     "accent": true,
+     "small": false
+    }
+   ]
+  }
+ ],
+ "end": {
+  "theme": "khair",
+  "series": "حافز",
+  "title": [
+   "جذرك",
+   "يكبر"
+  ],
+  "ep": "32",
+  "cta": "تابعني… كل يوم حافز",
+  "name": "علي الكندري · ALI ALKANDIRY",
+  "dur": 3.6
+ },
+ "previewAt": [
+  1.8,
+  4.0,
+  6.6,
+  9.2,
+  11.8,
+  15.0
+ ]
+}
