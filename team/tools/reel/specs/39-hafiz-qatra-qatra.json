@@ -1,0 +1,126 @@
+{
+ "mood": "rain",
+ "fx": "rain",
+ "seed": 339,
+ "tag": "حافز · 33",
+ "palette": {
+  "bg": [
+   "#1c2330",
+   "#3a3a48",
+   "#7a5a4a"
+  ],
+  "glow": "rgba(255,200,150,0.28)",
+  "ink": "#F4EBDD",
+  "muted": "#d9c8b4",
+  "accent": "#ffb36b",
+  "onAccent": "#1c2330",
+  "fxColor": "#cfe0f0"
+ },
+ "scenes": [
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "قطرات خفيفة هاليومين",
+     "size": 76,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "والكل يستانس",
+     "size": 115,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "ما ننطر سيل",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "عشان نفرح",
+     "size": 125,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "وانت بعد",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "لا تنطر الشي الكبير",
+     "size": 95,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "lines": [
+    {
+     "text": "افرح بالخفيف",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "اللي يجيك اليوم",
+     "size": 105,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "lines": [
+    {
+     "text": "الخير يجي",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "قطرة قطرة",
+     "size": 130,
+     "accent": true,
+     "small": false
+    }
+   ]
+  }
+ ],
+ "end": {
+  "theme": "khair",
+  "series": "حافز",
+  "title": [
+   "قطرة",
+   "قطرة"
+  ],
+  "ep": "33",
+  "cta": "تابعني… كل يوم حافز",
+  "name": "علي الكندري · ALI ALKANDIRY",
+  "dur": 3.6
+ },
+ "previewAt": [
+  1.8,
+  4.0,
+  6.6,
+  9.2,
+  11.8,
+  15.0
+ ]
+}
