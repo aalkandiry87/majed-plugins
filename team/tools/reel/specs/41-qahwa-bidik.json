@@ -1,0 +1,126 @@
+{
+ "mood": "dawn",
+ "fx": "leaves",
+ "seed": 241,
+ "tag": "قهوة وفكرة",
+ "palette": {
+  "bg": [
+   "#f6eadc",
+   "#e2c3a3",
+   "#b88763"
+  ],
+  "glow": "rgba(255,248,236,0.85)",
+  "ink": "#2b1a10",
+  "muted": "#6b4a35",
+  "accent": "#8a3415",
+  "onAccent": "#fff7ef",
+  "fxColor": "#6b4a35"
+ },
+ "scenes": [
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "فنجال الاثنين",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "وراسك مليان؟",
+     "size": 115,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "فكرة من كتاب",
+     "size": 76,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "المختصر",
+     "size": 130,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "قسّم همومك",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "شي بيدك",
+     "size": 125,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "lines": [
+    {
+     "text": "وشي",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "مو بيدك",
+     "size": 130,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "lines": [
+    {
+     "text": "اللي بيدك",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "ابدأ فيه اليوم",
+     "size": 110,
+     "accent": true,
+     "small": false
+    }
+   ]
+  }
+ ],
+ "end": {
+  "theme": "coffee",
+  "series": "قهوة وفكرة",
+  "title": [
+   "بيدك",
+   "ولا مو بيدك"
+  ],
+  "ep": "",
+  "cta": "تابعني… كل يوم فكرة",
+  "name": "علي الكندري · ALI ALKANDIRY",
+  "dur": 3.6
+ },
+ "previewAt": [
+  1.8,
+  4.0,
+  6.6,
+  9.2,
+  11.8,
+  15.0
+ ]
+}

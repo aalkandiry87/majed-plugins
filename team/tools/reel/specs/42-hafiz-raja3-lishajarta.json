@@ -1,0 +1,126 @@
+{
+ "mood": "night",
+ "fx": "stars",
+ "seed": 342,
+ "tag": "حافز · 34",
+ "palette": {
+  "bg": [
+   "#2a1a24",
+   "#4a2a2e",
+   "#8a4a36"
+  ],
+  "glow": "rgba(227,98,45,0.30)",
+  "ink": "#F4EBDD",
+  "muted": "#e6c9a8",
+  "accent": "#ffb36b",
+  "onAccent": "#2a1a24",
+  "fxColor": "#f4dcc0"
+ },
+ "scenes": [
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "دراسة كويتية تتبّعت",
+     "size": 72,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "عقاب الكويت",
+     "size": 120,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "114 ألف كيلو",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "بين الخليج وروسيا",
+     "size": 100,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "وكل خريف",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "رجع لنفس الشجرة",
+     "size": 100,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "lines": [
+    {
+     "text": "روح بعيد",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "قد ما تبي",
+     "size": 125,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "lines": [
+    {
+     "text": "بس لا تنسى",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "من وين بديت",
+     "size": 115,
+     "accent": true,
+     "small": false
+    }
+   ]
+  }
+ ],
+ "end": {
+  "theme": "khair",
+  "series": "حافز",
+  "title": [
+   "رجع",
+   "لشجرته"
+  ],
+  "ep": "34",
+  "cta": "تابعني… كل يوم حافز",
+  "name": "علي الكندري · ALI ALKANDIRY",
+  "dur": 3.6
+ },
+ "previewAt": [
+  1.8,
+  4.0,
+  6.6,
+  9.2,
+  11.8,
+  15.0
+ ]
+}
