@@ -1,0 +1,126 @@
+{
+ "mood": "dawn",
+ "fx": "leaves",
+ "seed": 146,
+ "tag": "الخير ياي · 36",
+ "palette": {
+  "bg": [
+   "#3a1e14",
+   "#8a3a1c",
+   "#e3622d"
+  ],
+  "glow": "rgba(255,214,170,0.35)",
+  "ink": "#FFF4E6",
+  "muted": "#ffd9b8",
+  "accent": "#ffd27a",
+  "onAccent": "#3a1e14",
+  "fxColor": "#ffe3c4"
+ },
+ "scenes": [
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "المشروعات السياحية تكمّل",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "50 سنة",
+     "size": 140,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "والجمعة بالخيران",
+     "size": 72,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "1500 شخص احتفلوا",
+     "size": 100,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "على طابع",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "السبعينات والثمانينات",
+     "size": 92,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "lines": [
+    {
+     "text": "الأماكن اللي كبرنا فيها",
+     "size": 72,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "للحين تفرّحنا",
+     "size": 110,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "lines": [
+    {
+     "text": "والذكريات الحلوة",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "باقي تنكتب",
+     "size": 125,
+     "accent": true,
+     "small": false
+    }
+   ]
+  }
+ ],
+ "end": {
+  "theme": "khair",
+  "series": "الخير ياي",
+  "title": [
+   "50 سنة",
+   "ذكريات"
+  ],
+  "ep": "36",
+  "cta": "تابعني لجرعة تفاؤل كل يوم",
+  "name": "علي الكندري · ALI ALKANDIRY",
+  "dur": 3.6
+ },
+ "previewAt": [
+  1.8,
+  4.0,
+  6.6,
+  9.2,
+  11.8,
+  15.0
+ ]
+}
