@@ -1,0 +1,126 @@
+{
+ "mood": "night",
+ "fx": "leaves",
+ "seed": 351,
+ "tag": "حافز · 37",
+ "palette": {
+  "bg": [
+   "#26202c",
+   "#4a3432",
+   "#8a5a3e"
+  ],
+  "glow": "rgba(227,98,45,0.30)",
+  "ink": "#F4EBDD",
+  "muted": "#e6c9a8",
+  "accent": "#ffb36b",
+  "onAccent": "#26202c",
+  "fxColor": "#f4dcc0"
+ },
+ "scenes": [
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "الأرصاد حذّرت",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "من الصقيع",
+     "size": 135,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "فجر اليوم",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "أقل من 3 درجات",
+     "size": 105,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "يغطي الزرع",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "ويبرّده",
+     "size": 130,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "lines": [
+    {
+     "text": "بس أول ما تطلع الشمس",
+     "size": 72,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "يذوب ويسقيه",
+     "size": 115,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "lines": [
+    {
+     "text": "والوقت الصعب عليك",
+     "size": 76,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "بيذوب ويسقيك",
+     "size": 110,
+     "accent": true,
+     "small": false
+    }
+   ]
+  }
+ ],
+ "end": {
+  "theme": "khair",
+  "series": "حافز",
+  "title": [
+   "يذوب",
+   "ويسقيك"
+  ],
+  "ep": "37",
+  "cta": "تابعني… كل يوم حافز",
+  "name": "علي الكندري · ALI ALKANDIRY",
+  "dur": 3.6
+ },
+ "previewAt": [
+  1.8,
+  4.0,
+  6.6,
+  9.2,
+  11.8,
+  15.0
+ ]
+}

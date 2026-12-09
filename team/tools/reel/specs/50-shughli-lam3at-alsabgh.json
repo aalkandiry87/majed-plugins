@@ -1,0 +1,126 @@
+{
+ "mood": "night",
+ "fx": "leaves",
+ "seed": 150,
+ "tag": "شغلي",
+ "palette": {
+  "bg": [
+   "#1B1411",
+   "#241B17",
+   "#3A2A22"
+  ],
+  "glow": "rgba(227,98,45,0.28)",
+  "ink": "#F4EBDD",
+  "muted": "#C9A27E",
+  "accent": "#E3622D",
+  "onAccent": "#1B1411",
+  "fxColor": "#C9A27E"
+ },
+ "scenes": [
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "سيارة بالمعرض",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "تلمع بعينك",
+     "size": 120,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "بس بصورة الجوال",
+     "size": 72,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "انعكاسات بكل مكان",
+     "size": 96,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "والزبون يبي",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "يشوف خطوطها",
+     "size": 115,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "lines": [
+    {
+     "text": "لقطة ماشية",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "وضو يمشي على الصبغ",
+     "size": 92,
+     "accent": true,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "lines": [
+    {
+     "text": "عندك معرض سيارات؟",
+     "size": 72,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "أرسل «إعلان»",
+     "size": 115,
+     "accent": true,
+     "small": false
+    }
+   ]
+  }
+ ],
+ "end": {
+  "theme": "work",
+  "series": "شغلي",
+  "title": [
+   "لمعة",
+   "الصبغ"
+  ],
+  "ep": "",
+  "cta": "أرسل «إعلان» بالخاص",
+  "name": "علي الكندري · ALI ALKANDIRY",
+  "dur": 3.6
+ },
+ "previewAt": [
+  1.8,
+  4.0,
+  6.6,
+  9.2,
+  11.8,
+  15.0
+ ]
+}
