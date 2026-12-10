@@ -1,0 +1,126 @@
+{
+ "mood": "night",
+ "fx": "stars",
+ "seed": 354,
+ "tag": "حافز · 38",
+ "palette": {
+  "bg": [
+   "#26202c",
+   "#4a3432",
+   "#8a5a3e"
+  ],
+  "glow": "rgba(227,98,45,0.30)",
+  "ink": "#F4EBDD",
+  "muted": "#e6c9a8",
+  "accent": "#ffb36b",
+  "onAccent": "#26202c",
+  "fxColor": "#f4dcc0"
+ },
+ "scenes": [
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "اليوم 11 ديسمبر",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "يوم الجبال",
+     "size": 125,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "اللي يطلع الجبل",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "يتعب بالطريق",
+     "size": 115,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "بس لا وقف",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "والتفت وراه",
+     "size": 120,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "lines": [
+    {
+     "text": "يشوف المسافة",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "اللي قطعها",
+     "size": 120,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "lines": [
+    {
+     "text": "التفت وراك",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "وشوف وين وصلت",
+     "size": 105,
+     "accent": true,
+     "small": false
+    }
+   ]
+  }
+ ],
+ "end": {
+  "theme": "khair",
+  "series": "حافز",
+  "title": [
+   "التفت",
+   "وراك"
+  ],
+  "ep": 38,
+  "cta": "تابعني… كل يوم حافز",
+  "name": "علي الكندري · ALI ALKANDIRY",
+  "dur": 3.6
+ },
+ "previewAt": [
+  1.8,
+  4.0,
+  6.6,
+  9.2,
+  11.8,
+  15.0
+ ]
+}
