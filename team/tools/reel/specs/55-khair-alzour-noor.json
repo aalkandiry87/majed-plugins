@@ -1,0 +1,126 @@
+{
+ "mood": "dawn",
+ "fx": "stars",
+ "seed": 155,
+ "tag": "الخير ياي · 39",
+ "palette": {
+  "bg": [
+   "#3a1e14",
+   "#8a3a1c",
+   "#e3622d"
+  ],
+  "glow": "rgba(255,214,170,0.35)",
+  "ink": "#FFF4E6",
+  "muted": "#ffd9b8",
+  "accent": "#ffd27a",
+  "onAccent": "#3a1e14",
+  "fxColor": "#ffe3c4"
+ },
+ "scenes": [
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "خبر حلو للكويت",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "الزور الشمالية",
+     "size": 115,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "تمويلها اكتمل",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "18 بنك ويا بعض",
+     "size": 105,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "كهربا",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "2700 ميغاواط",
+     "size": 120,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "lines": [
+    {
+     "text": "وماي باليوم",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "120 مليون غالون",
+     "size": 100,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "lines": [
+    {
+     "text": "بنية تحتية تكبر",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "لبكرة أحلى",
+     "size": 125,
+     "accent": true,
+     "small": false
+    }
+   ]
+  }
+ ],
+ "end": {
+  "theme": "khair",
+  "series": "الخير ياي",
+  "title": [
+   "نور",
+   "وماي"
+  ],
+  "ep": 39,
+  "cta": "تابعني لجرعة تفاؤل كل يوم",
+  "name": "علي الكندري · ALI ALKANDIRY",
+  "dur": 3.6
+ },
+ "previewAt": [
+  1.8,
+  4.0,
+  6.6,
+  9.2,
+  11.8,
+  15.0
+ ]
+}

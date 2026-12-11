@@ -1,0 +1,126 @@
+{
+ "mood": "night",
+ "fx": "stars",
+ "seed": 357,
+ "tag": "حافز · 39",
+ "palette": {
+  "bg": [
+   "#26202c",
+   "#4a3432",
+   "#8a5a3e"
+  ],
+  "glow": "rgba(227,98,45,0.30)",
+  "ink": "#F4EBDD",
+  "muted": "#e6c9a8",
+  "accent": "#ffb36b",
+  "onAccent": "#26202c",
+  "fxColor": "#f4dcc0"
+ },
+ "scenes": [
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "تخيّل فكرتك",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "على جدار بالديرة",
+     "size": 100,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "مجلس الثقافة والفنون",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "يدوّر فنانين",
+     "size": 115,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "لعمل فني كبير",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "بنفق بوابة الشامية",
+     "size": 95,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "lines": [
+    {
+     "text": "آخر موعد",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "25 يناير",
+     "size": 135,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "lines": [
+    {
+     "text": "عندك فكرة؟",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "لا تخليها ببالك",
+     "size": 105,
+     "accent": true,
+     "small": false
+    }
+   ]
+  }
+ ],
+ "end": {
+  "theme": "khair",
+  "series": "حافز",
+  "title": [
+   "فكرتك",
+   "على الجدار"
+  ],
+  "ep": 39,
+  "cta": "تابعني… كل يوم حافز",
+  "name": "علي الكندري · ALI ALKANDIRY",
+  "dur": 3.6
+ },
+ "previewAt": [
+  1.8,
+  4.0,
+  6.6,
+  9.2,
+  11.8,
+  15.0
+ ]
+}
