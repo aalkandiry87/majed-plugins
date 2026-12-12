@@ -1,0 +1,126 @@
+{
+ "mood": "night",
+ "fx": "leaves",
+ "seed": 159,
+ "tag": "شغلي",
+ "palette": {
+  "bg": [
+   "#1B1411",
+   "#241B17",
+   "#3A2A22"
+  ],
+  "glow": "rgba(227,98,45,0.28)",
+  "ink": "#F4EBDD",
+  "muted": "#C9A27E",
+  "accent": "#E3622D",
+  "onAccent": "#1B1411",
+  "fxColor": "#C9A27E"
+ },
+ "scenes": [
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "جلسة سبا",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "تريّحك من أول دقيقة",
+     "size": 96,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "بس بصورة الجوال",
+     "size": 72,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "المكان يبان عادي",
+     "size": 105,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "والزبون يبي يحس",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "بالهدوء قبل لا يحجز",
+     "size": 90,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "lines": [
+    {
+     "text": "ضو ناعم وبخار",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "ولقطات بطيئة",
+     "size": 115,
+     "accent": true,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "lines": [
+    {
+     "text": "عندك سبا؟",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "أرسل «إعلان»",
+     "size": 115,
+     "accent": true,
+     "small": false
+    }
+   ]
+  }
+ ],
+ "end": {
+  "theme": "work",
+  "series": "شغلي",
+  "title": [
+   "هدوء",
+   "ينحس"
+  ],
+  "ep": "",
+  "cta": "أرسل «إعلان» بالخاص",
+  "name": "علي الكندري · ALI ALKANDIRY",
+  "dur": 3.6
+ },
+ "previewAt": [
+  1.8,
+  4.0,
+  6.6,
+  9.2,
+  11.8,
+  15.0
+ ]
+}
