@@ -1,0 +1,126 @@
+{
+ "mood": "night",
+ "fx": "stars",
+ "seed": 363,
+ "tag": "حافز · 41",
+ "palette": {
+  "bg": [
+   "#2a2622",
+   "#4d4038",
+   "#8a6a52"
+  ],
+  "glow": "rgba(240,200,160,0.28)",
+  "ink": "#F4EBDD",
+  "muted": "#e6c9a8",
+  "accent": "#ffb36b",
+  "onAccent": "#2a2622",
+  "fxColor": "#f4dcc0"
+ },
+ "scenes": [
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "الأرصاد توقعت",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "ضباب اليوم",
+     "size": 120,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "وبالضباب",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "ما تشوف آخر الطريق",
+     "size": 96,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "بس ضو سيارتك",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "يكفي للي قدامك",
+     "size": 105,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "lines": [
+    {
+     "text": "وطريقك بالحياة",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "نفس الشي",
+     "size": 120,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "lines": [
+    {
+     "text": "ما تحتاج تشوفه كله",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "الخطوة الياية تكفي",
+     "size": 100,
+     "accent": true,
+     "small": false
+    }
+   ]
+  }
+ ],
+ "end": {
+  "theme": "khair",
+  "series": "حافز",
+  "title": [
+   "الخطوة",
+   "الياية"
+  ],
+  "ep": 41,
+  "cta": "تابعني… كل يوم حافز",
+  "name": "علي الكندري · ALI ALKANDIRY",
+  "dur": 3.6
+ },
+ "previewAt": [
+  1.8,
+  4.0,
+  6.6,
+  9.2,
+  11.8,
+  15.0
+ ]
+}
