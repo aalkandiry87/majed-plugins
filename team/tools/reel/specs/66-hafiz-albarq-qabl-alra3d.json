@@ -1,0 +1,126 @@
+{
+ "mood": "rain",
+ "fx": "rain",
+ "seed": 366,
+ "tag": "حافز · 42",
+ "palette": {
+  "bg": [
+   "#2a2622",
+   "#4d4038",
+   "#8a6a52"
+  ],
+  "glow": "rgba(240,200,160,0.28)",
+  "ink": "#F4EBDD",
+  "muted": "#e6c9a8",
+  "accent": "#ffb36b",
+  "onAccent": "#2a2622",
+  "fxColor": "#f4dcc0"
+ },
+ "scenes": [
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "الأرصاد توقعت",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "مطر ورعد",
+     "size": 120,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "وبالرعد",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "تشوف البرق أول",
+     "size": 105,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "lines": [
+    {
+     "text": "وبعده بثواني",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "يوصلك الصوت",
+     "size": 110,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "lines": [
+    {
+     "text": "خل شغلك مثله",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "يبان قبل كلامك",
+     "size": 105,
+     "accent": false,
+     "small": false
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "lines": [
+    {
+     "text": "سوّه أول",
+     "size": 80,
+     "accent": false,
+     "small": true
+    },
+    {
+     "text": "والكلام بعدين",
+     "size": 110,
+     "accent": true,
+     "small": false
+    }
+   ]
+  }
+ ],
+ "end": {
+  "theme": "khair",
+  "series": "حافز",
+  "title": [
+   "البرق",
+   "قبل الرعد"
+  ],
+  "ep": 42,
+  "cta": "تابعني… كل يوم حافز",
+  "name": "علي الكندري · ALI ALKANDIRY",
+  "dur": 3.6
+ },
+ "previewAt": [
+  1.8,
+  4.0,
+  6.6,
+  9.2,
+  11.8,
+  15.0
+ ]
+}
