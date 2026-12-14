@@ -870,9 +870,9 @@
 
 ## الثلاثاء 15 ديسمبر
 
-| الثلاثاء 15 ديسمبر | 10:00 AM | الخير ياي 42 | `team/work/production/reels/64-khair-3oqool-tatamarran.mp4` | 14900 | Kuwait Times 12 ديسمبر 2026 (عن كونا: طلاب الكويت أخذوا 3 برونزيات بالبطولة العربية الثالثة للألعاب الرياضية والمنطقية من الألكسو، أونلاين، 47 طالب من 8 دول، والكويت بـ5 طلاب؛ ما ذكرنا أي اسم): https://kuwaittimes.com/article/55390/kuwait/kuwaiti-students-win-3-bronze-medals-at-arab-math-and-logic-games-championship/ | جاهز |
-| الثلاثاء 15 ديسمبر | 12:00 PM | شغلي | `team/work/production/reels/65-shughli-alsabba-tbee3.mp4` | 14900 | لا يوجد ادعاء واقعي (قطاع الكافيهات، أول مرة) | جاهز |
-| الثلاثاء 15 ديسمبر | 6:00 PM | حافز 42 | `team/work/production/reels/66-hafiz-albarq-qabl-alra3d.mp4` | 14900 | Kuwait Times 13 ديسمبر 2026 (عن كونا، الأرصاد: الثلاثاء والأربعاء مطر يكون رعدي أحيانًا): https://kuwaittimes.com/article/55441/kuwait/rain-chances-return-early-in-the-week-as-cold-spell-eases/ | جاهز |
+| الثلاثاء 15 ديسمبر | 10:00 AM | الخير ياي 42 | `team/work/production/reels/64-khair-3oqool-tatamarran.mp4` | 14900 | Kuwait Times 12 ديسمبر 2026 (عن كونا: طلاب الكويت أخذوا 3 برونزيات بالبطولة العربية الثالثة للألعاب الرياضية والمنطقية من الألكسو، أونلاين، 47 طالب من 8 دول، والكويت بـ5 طلاب؛ ما ذكرنا أي اسم): https://kuwaittimes.com/article/55390/kuwait/kuwaiti-students-win-3-bronze-medals-at-arab-math-and-logic-games-championship/ | مجدول |
+| الثلاثاء 15 ديسمبر | 12:00 PM | شغلي | `team/work/production/reels/65-shughli-alsabba-tbee3.mp4` | 14900 | لا يوجد ادعاء واقعي (قطاع الكافيهات، أول مرة) | مجدول |
+| الثلاثاء 15 ديسمبر | 6:00 PM | حافز 42 | `team/work/production/reels/66-hafiz-albarq-qabl-alra3d.mp4` | 14900 | Kuwait Times 13 ديسمبر 2026 (عن كونا، الأرصاد: الثلاثاء والأربعاء مطر يكون رعدي أحيانًا): https://kuwaittimes.com/article/55441/kuwait/rain-chances-return-early-in-the-week-as-cold-spell-eases/ | مجدول |
 
 ### «عقول تتمرن» (الخير ياي 42). الثلاثاء 15 ديسمبر، 10:00 AM
 ```
