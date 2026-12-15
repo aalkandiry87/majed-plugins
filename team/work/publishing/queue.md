@@ -909,9 +909,9 @@
 
 ## الأربعاء 16 ديسمبر
 
-| الأربعاء 16 ديسمبر | 10:00 AM | الخير ياي 43 | `team/work/production/reels/67-khair-jeel-yifham.mp4` | 14900 | Kuwait Times 14 ديسمبر 2026 (عن كونا: ختام حملة «جيل» للتوعية بالذكاء الاصطناعي، من 18 نوفمبر لين 10 ديسمبر، وصلت 12,500 طالب بـ35 مدرسة حكومية؛ ما ذكرنا أي اسم): https://kuwaittimes.com/article/55567/kuwait/other-news/education-ministry-strengthens-digital-literacy-to-prepare-future-generations/ | ينتظر الجدولة |
-| الأربعاء 16 ديسمبر | 12:00 PM | قهوة وفكرة | `team/work/production/reels/68-qahwa-waraqa-ma-tinsa.mp4` | 14900 | لا يوجد ادعاء واقعي؛ كتاب «The Checklist Manifesto» لـ Atul Gawande (قائمة الخطوات، كتاب ما استخدمناه قبل) | ينتظر الجدولة |
-| الأربعاء 16 ديسمبر | 6:00 PM | حافز 43 | `team/work/production/reels/69-hafiz-28-harf.mp4` | 14900 | Kuwait Times 14 ديسمبر 2026 (عن كونا: اليوم العالمي للغة العربية 18 ديسمبر، مناسبة سنوية ثابتة): https://kuwaittimes.com/article/55517/kuwait/nccal-marks-world-arabic-language-day-with-publications-exhibition/ | ينتظر الجدولة |
+| الأربعاء 16 ديسمبر | 10:00 AM | الخير ياي 43 | `team/work/production/reels/67-khair-jeel-yifham.mp4` | 14900 | Kuwait Times 14 ديسمبر 2026 (عن كونا: ختام حملة «جيل» للتوعية بالذكاء الاصطناعي، من 18 نوفمبر لين 10 ديسمبر، وصلت 12,500 طالب بـ35 مدرسة حكومية؛ ما ذكرنا أي اسم): https://kuwaittimes.com/article/55567/kuwait/other-news/education-ministry-strengthens-digital-literacy-to-prepare-future-generations/ | مجدول |
+| الأربعاء 16 ديسمبر | 12:00 PM | قهوة وفكرة | `team/work/production/reels/68-qahwa-waraqa-ma-tinsa.mp4` | 14900 | لا يوجد ادعاء واقعي؛ كتاب «The Checklist Manifesto» لـ Atul Gawande (قائمة الخطوات، كتاب ما استخدمناه قبل) | مجدول |
+| الأربعاء 16 ديسمبر | 6:00 PM | حافز 43 | `team/work/production/reels/69-hafiz-28-harf.mp4` | 14900 | Kuwait Times 14 ديسمبر 2026 (عن كونا: اليوم العالمي للغة العربية 18 ديسمبر، مناسبة سنوية ثابتة): https://kuwaittimes.com/article/55517/kuwait/nccal-marks-world-arabic-language-day-with-publications-exhibition/ | مجدول |
 
 ### «جيل يفهم الأداة» (الخير ياي 43). الأربعاء 16 ديسمبر، 10:00 AM
 ```
