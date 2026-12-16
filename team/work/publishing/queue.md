@@ -950,9 +950,9 @@
 
 ## الخميس 17 ديسمبر
 
-| الخميس 17 ديسمبر | 10:00 AM | الخير ياي 44 | `team/work/production/reels/70-khair-15-mashroo3.mp4` | 14900 | Kuwait Times 14 ديسمبر 2026 (دفعة 2026 من Kuwait Digital Startup Campus: 15 مشروع ناشئ، من أكتوبر لين ديسمبر، 53% فيها نساء بأدوار تأسيس أو قيادة؛ ما ذكرنا أي اسم): https://kuwaittimes.com/article/55529/kuwait/other-news/kuwait-digital-startup-campus-graduates-15-startups-and-names-demo-day-winners/ | انظر التقرير |
-| الخميس 17 ديسمبر | 12:00 PM | شغلي | `team/work/production/reels/71-shughli-algmash-yitkallam.mp4` | 14900 | لا يوجد ادعاء واقعي (قطاع العبايات، أول مرة) | انظر التقرير |
-| الخميس 17 ديسمبر | 6:00 PM | حافز 44 | `team/work/production/reels/72-hafiz-inta-jimhoora.mp4` | 14900 | سبق 13 ديسمبر 2026 (مباراة السوبر السعودي 19 ديسمبر بملعب جابر الأحمد الدولي بالكويت): https://sabq.org/article/qfgr2to | انظر التقرير |
+| الخميس 17 ديسمبر | 10:00 AM | الخير ياي 44 | `team/work/production/reels/70-khair-15-mashroo3.mp4` | 14900 | Kuwait Times 14 ديسمبر 2026 (دفعة 2026 من Kuwait Digital Startup Campus: 15 مشروع ناشئ، من أكتوبر لين ديسمبر، 53% فيها نساء بأدوار تأسيس أو قيادة؛ ما ذكرنا أي اسم): https://kuwaittimes.com/article/55529/kuwait/other-news/kuwait-digital-startup-campus-graduates-15-startups-and-names-demo-day-winners/ | مجدول |
+| الخميس 17 ديسمبر | 12:00 PM | شغلي | `team/work/production/reels/71-shughli-algmash-yitkallam.mp4` | 14900 | لا يوجد ادعاء واقعي (قطاع العبايات، أول مرة) | مجدول |
+| الخميس 17 ديسمبر | 6:00 PM | حافز 44 | `team/work/production/reels/72-hafiz-inta-jimhoora.mp4` | 14900 | سبق 13 ديسمبر 2026 (مباراة السوبر السعودي 19 ديسمبر بملعب جابر الأحمد الدولي بالكويت): https://sabq.org/article/qfgr2to | مجدول |
 
 ### «15 مشروع تخرّجوا» (الخير ياي 44). الخميس 17 ديسمبر، 10:00 AM
 ```
